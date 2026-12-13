@@ -229,3 +229,11 @@ Documentation: (to be published)
 This repository represents research-stage work.
 Claims, performance, and scope may evolve as validation continues.
 
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `WHITEPAPER`
+2. `STALLION INSPIRED ALGORITHMS`
+3. `STALLION’S CHARACTERISTICS`
